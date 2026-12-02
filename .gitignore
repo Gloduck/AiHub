@@ -1,5 +1,7 @@
 env.ini
 **/env.ini
+env.txt
+**/env.ini
 __pycache__/
 **/__pycache__/
 AGENTS.md
